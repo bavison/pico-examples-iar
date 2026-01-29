@@ -1,4 +1,7 @@
 Debug/
+*.cmake
+CMakeCache.txt
+CMakeFiles/
 *.dep
 *.ewt
 *.log

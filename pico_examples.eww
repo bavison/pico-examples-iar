@@ -340,15 +340,6 @@
         <path>$WS_DIR$\usb\device\dev_lowlevel\dev_lowlevel.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\usb\host\tinyusb_host_examples\bare_api\tinyusb_host_bare_api.ewp</path>
-    </project>
-    <project>
-        <path>$WS_DIR$\usb\host\tinyusb_host_examples\cdc_msc_hid\tinyusb_host_cdc_msc_hid.ewp</path>
-    </project>
-    <project>
-        <path>$WS_DIR$\usb\host\tinyusb_host_examples\hid_controller\tinyusb_host_hid_controller.ewp</path>
-    </project>
-    <project>
         <path>$WS_DIR$\watchdog\hello_watchdog\hello_watchdog.ewp</path>
     </project>
     <batchBuild>
@@ -804,18 +795,6 @@
             </member>
             <member>
                 <project>dev_lowlevel</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_bare_api</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_cdc_msc_hid</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_hid_controller</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
@@ -1278,18 +1257,6 @@
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
-                <project>tinyusb_host_bare_api</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_cdc_msc_hid</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_hid_controller</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
                 <project>hello_watchdog</project>
                 <configuration>MinSizeRel</configuration>
             </member>
@@ -1749,18 +1716,6 @@
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
-                <project>tinyusb_host_bare_api</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_cdc_msc_hid</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_hid_controller</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
                 <project>hello_watchdog</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
@@ -2217,18 +2172,6 @@
             </member>
             <member>
                 <project>dev_lowlevel</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_bare_api</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_cdc_msc_hid</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>tinyusb_host_hid_controller</project>
                 <configuration>Release</configuration>
             </member>
             <member>
