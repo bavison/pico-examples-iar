@@ -1,15 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <workspace>
     <project>
-        <path>$WS_DIR$\blink\blink.ewp</path>
-    </project>
-    <project>
-        <path>$WS_DIR$\hello_world\serial\hello_serial.ewp</path>
-    </project>
-    <project>
-        <path>$WS_DIR$\hello_world\usb\hello_usb.ewp</path>
-    </project>
-    <project>
         <path>$WS_DIR$\adc\adc_console\adc_console.ewp</path>
     </project>
     <project>
@@ -22,10 +13,13 @@
         <path>$WS_DIR$\adc\joystick_display\joystick_display.ewp</path>
     </project>
     <project>
+        <path>$WS_DIR$\adc\microphone_adc\microphone_adc.ewp</path>
+    </project>
+    <project>
         <path>$WS_DIR$\adc\onboard_temperature\onboard_temperature.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\adc\microphone_adc\microphone_adc.ewp</path>
+        <path>$WS_DIR$\blink\blink.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\clocks\detached_clk_peri\clocks_detached_clk_peri.ewp</path>
@@ -85,10 +79,19 @@
         <path>$WS_DIR$\gpio\hello_gpio_irq\hello_gpio_irq.ewp</path>
     </project>
     <project>
+        <path>$WS_DIR$\hello_world\serial\hello_serial.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\hello_world\usb\hello_usb.ewp</path>
+    </project>
+    <project>
         <path>$WS_DIR$\i2c\bmp280_i2c\bmp280_i2c.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\i2c\bus_scan\i2c_bus_scan.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\i2c\ht16k33_i2c\ht16k33_i2c.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\i2c\lcd_1602_i2c\lcd_1602_i2c.ewp</path>
@@ -109,19 +112,16 @@
         <path>$WS_DIR$\i2c\mpu6050_i2c\mpu6050_i2c.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\i2c\ssd1306_i2c\ssd1306_i2c.ewp</path>
-    </project>
-    <project>
         <path>$WS_DIR$\i2c\pa1010d_i2c\pa1010d_i2c.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\i2c\pcf8523_i2c\pcf8523_i2c.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\i2c\ht16k33_i2c\ht16k33_i2c.ewp</path>
+        <path>$WS_DIR$\i2c\slave_mem_i2c\slave_mem_i2c.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\i2c\slave_mem_i2c\slave_mem_i2c.ewp</path>
+        <path>$WS_DIR$\i2c\ssd1306_i2c\ssd1306_i2c.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\interp\hello_interp\hello_interp.ewp</path>
@@ -166,13 +166,13 @@
         <path>$WS_DIR$\pio\i2c\pio_i2c_bus_scan.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\pio\ir_nec\nec_transmit_library\nec_transmit_library.ewp</path>
+        <path>$WS_DIR$\pio\ir_nec\ir_loopback\pio_ir_loopback.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\pio\ir_nec\nec_receive_library\nec_receive_library.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\pio\ir_nec\ir_loopback\pio_ir_loopback.ewp</path>
+        <path>$WS_DIR$\pio\ir_nec\nec_transmit_library\nec_transmit_library.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\pio\logic_analyser\pio_logic_analyser.ewp</path>
@@ -208,10 +208,10 @@
         <path>$WS_DIR$\pio\uart_tx\pio_uart_tx.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\pio\ws2812\pio_ws2812_parallel.ewp</path>
+        <path>$WS_DIR$\pio\ws2812\pio_ws2812.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\pio\ws2812\pio_ws2812.ewp</path>
+        <path>$WS_DIR$\pio\ws2812\pio_ws2812_parallel.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\pwm\hello_pwm\hello_pwm.ewp</path>
@@ -235,25 +235,25 @@
         <path>$WS_DIR$\spi\bme280_spi\bme280_spi.ewp</path>
     </project>
     <project>
+        <path>$WS_DIR$\spi\max7219_32x8_spi\max7219_32x8_spi.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\spi\max7219_8x7seg_spi\max7219_8x7seg_spi.ewp</path>
+    </project>
+    <project>
         <path>$WS_DIR$\spi\mpu9250_spi\mpu9250_spi.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\spi\spi_dma\spi_dma.ewp</path>
     </project>
     <project>
+        <path>$WS_DIR$\spi\spi_flash\spi_flash.ewp</path>
+    </project>
+    <project>
         <path>$WS_DIR$\spi\spi_master_slave\spi_master\spi_master.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\spi\spi_master_slave\spi_slave\spi_slave.ewp</path>
-    </project>
-    <project>
-        <path>$WS_DIR$\spi\spi_flash\spi_flash.ewp</path>
-    </project>
-    <project>
-        <path>$WS_DIR$\spi\max7219_32x8_spi\max7219_32x8_spi.ewp</path>
-    </project>
-    <project>
-        <path>$WS_DIR$\spi\max7219_8x7seg_spi\max7219_8x7seg_spi.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\system\hello_double_tap\hello_double_tap.ewp</path>
@@ -281,6 +281,12 @@
     </project>
     <project>
         <path>$WS_DIR$\uart\uart_advanced\uart_advanced.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\usb\device\dev_hid_composite\dev_hid_composite.ewp</path>
+    </project>
+    <project>
+        <path>$WS_DIR$\usb\device\dev_lowlevel\dev_lowlevel.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\usb\device\tinyusb_device_examples\audio_4_channel_mic\tinyusb_dev_audio_4_channel_mic.ewp</path>
@@ -334,35 +340,17 @@
         <path>$WS_DIR$\usb\device\tinyusb_device_examples\webusb_serial\tinyusb_dev_webusb_serial.ewp</path>
     </project>
     <project>
-        <path>$WS_DIR$\usb\device\dev_hid_composite\dev_hid_composite.ewp</path>
-    </project>
-    <project>
-        <path>$WS_DIR$\usb\device\dev_lowlevel\dev_lowlevel.ewp</path>
-    </project>
-    <project>
         <path>$WS_DIR$\watchdog\hello_watchdog\hello_watchdog.ewp</path>
     </project>
     <batchBuild>
         <batchDefinition>
             <name>All - Debug</name>
             <member>
-                <project>nec_transmit_library</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
                 <project>nec_receive_library</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
-                <project>blink</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>hello_serial</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>hello_usb</project>
+                <project>nec_transmit_library</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
@@ -382,11 +370,15 @@
                 <configuration>Debug</configuration>
             </member>
             <member>
+                <project>microphone_adc</project>
+                <configuration>Debug</configuration>
+            </member>
+            <member>
                 <project>onboard_temperature</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
-                <project>microphone_adc</project>
+                <project>blink</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
@@ -466,11 +458,23 @@
                 <configuration>Debug</configuration>
             </member>
             <member>
+                <project>hello_serial</project>
+                <configuration>Debug</configuration>
+            </member>
+            <member>
+                <project>hello_usb</project>
+                <configuration>Debug</configuration>
+            </member>
+            <member>
                 <project>bmp280_i2c</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
                 <project>i2c_bus_scan</project>
+                <configuration>Debug</configuration>
+            </member>
+            <member>
+                <project>ht16k33_i2c</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
@@ -498,10 +502,6 @@
                 <configuration>Debug</configuration>
             </member>
             <member>
-                <project>ssd1306_i2c</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
                 <project>pa1010d_i2c</project>
                 <configuration>Debug</configuration>
             </member>
@@ -510,11 +510,11 @@
                 <configuration>Debug</configuration>
             </member>
             <member>
-                <project>ht16k33_i2c</project>
+                <project>slave_mem_i2c</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
-                <project>slave_mem_i2c</project>
+                <project>ssd1306_i2c</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
@@ -622,11 +622,11 @@
                 <configuration>Debug</configuration>
             </member>
             <member>
-                <project>pio_ws2812_parallel</project>
+                <project>pio_ws2812</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
-                <project>pio_ws2812</project>
+                <project>pio_ws2812_parallel</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
@@ -658,6 +658,14 @@
                 <configuration>Debug</configuration>
             </member>
             <member>
+                <project>max7219_32x8_spi</project>
+                <configuration>Debug</configuration>
+            </member>
+            <member>
+                <project>max7219_8x7seg_spi</project>
+                <configuration>Debug</configuration>
+            </member>
+            <member>
                 <project>mpu9250_spi</project>
                 <configuration>Debug</configuration>
             </member>
@@ -666,23 +674,15 @@
                 <configuration>Debug</configuration>
             </member>
             <member>
+                <project>spi_flash</project>
+                <configuration>Debug</configuration>
+            </member>
+            <member>
                 <project>spi_master</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
                 <project>spi_slave</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>spi_flash</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>max7219_32x8_spi</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>max7219_8x7seg_spi</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
@@ -719,6 +719,14 @@
             </member>
             <member>
                 <project>uart_advanced</project>
+                <configuration>Debug</configuration>
+            </member>
+            <member>
+                <project>dev_hid_composite</project>
+                <configuration>Debug</configuration>
+            </member>
+            <member>
+                <project>dev_lowlevel</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
@@ -787,14 +795,6 @@
             </member>
             <member>
                 <project>tinyusb_dev_webusb_serial</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>dev_hid_composite</project>
-                <configuration>Debug</configuration>
-            </member>
-            <member>
-                <project>dev_lowlevel</project>
                 <configuration>Debug</configuration>
             </member>
             <member>
@@ -805,23 +805,11 @@
         <batchDefinition>
             <name>All - MinSizeRel</name>
             <member>
-                <project>nec_transmit_library</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
                 <project>nec_receive_library</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
-                <project>blink</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
-                <project>hello_serial</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
-                <project>hello_usb</project>
+                <project>nec_transmit_library</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
@@ -841,11 +829,15 @@
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
+                <project>microphone_adc</project>
+                <configuration>MinSizeRel</configuration>
+            </member>
+            <member>
                 <project>onboard_temperature</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
-                <project>microphone_adc</project>
+                <project>blink</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
@@ -925,11 +917,23 @@
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
+                <project>hello_serial</project>
+                <configuration>MinSizeRel</configuration>
+            </member>
+            <member>
+                <project>hello_usb</project>
+                <configuration>MinSizeRel</configuration>
+            </member>
+            <member>
                 <project>bmp280_i2c</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
                 <project>i2c_bus_scan</project>
+                <configuration>MinSizeRel</configuration>
+            </member>
+            <member>
+                <project>ht16k33_i2c</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
@@ -957,10 +961,6 @@
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
-                <project>ssd1306_i2c</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
                 <project>pa1010d_i2c</project>
                 <configuration>MinSizeRel</configuration>
             </member>
@@ -969,11 +969,11 @@
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
-                <project>ht16k33_i2c</project>
+                <project>slave_mem_i2c</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
-                <project>slave_mem_i2c</project>
+                <project>ssd1306_i2c</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
@@ -1081,11 +1081,11 @@
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
-                <project>pio_ws2812_parallel</project>
+                <project>pio_ws2812</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
-                <project>pio_ws2812</project>
+                <project>pio_ws2812_parallel</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
@@ -1117,6 +1117,14 @@
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
+                <project>max7219_32x8_spi</project>
+                <configuration>MinSizeRel</configuration>
+            </member>
+            <member>
+                <project>max7219_8x7seg_spi</project>
+                <configuration>MinSizeRel</configuration>
+            </member>
+            <member>
                 <project>mpu9250_spi</project>
                 <configuration>MinSizeRel</configuration>
             </member>
@@ -1125,23 +1133,15 @@
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
+                <project>spi_flash</project>
+                <configuration>MinSizeRel</configuration>
+            </member>
+            <member>
                 <project>spi_master</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
                 <project>spi_slave</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
-                <project>spi_flash</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
-                <project>max7219_32x8_spi</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
-                <project>max7219_8x7seg_spi</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
@@ -1178,6 +1178,14 @@
             </member>
             <member>
                 <project>uart_advanced</project>
+                <configuration>MinSizeRel</configuration>
+            </member>
+            <member>
+                <project>dev_hid_composite</project>
+                <configuration>MinSizeRel</configuration>
+            </member>
+            <member>
+                <project>dev_lowlevel</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
@@ -1246,14 +1254,6 @@
             </member>
             <member>
                 <project>tinyusb_dev_webusb_serial</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
-                <project>dev_hid_composite</project>
-                <configuration>MinSizeRel</configuration>
-            </member>
-            <member>
-                <project>dev_lowlevel</project>
                 <configuration>MinSizeRel</configuration>
             </member>
             <member>
@@ -1264,23 +1264,11 @@
         <batchDefinition>
             <name>All - RelWithDebInfo</name>
             <member>
-                <project>nec_transmit_library</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
                 <project>nec_receive_library</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
-                <project>blink</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
-                <project>hello_serial</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
-                <project>hello_usb</project>
+                <project>nec_transmit_library</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
@@ -1300,11 +1288,15 @@
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
+                <project>microphone_adc</project>
+                <configuration>RelWithDebInfo</configuration>
+            </member>
+            <member>
                 <project>onboard_temperature</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
-                <project>microphone_adc</project>
+                <project>blink</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
@@ -1384,11 +1376,23 @@
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
+                <project>hello_serial</project>
+                <configuration>RelWithDebInfo</configuration>
+            </member>
+            <member>
+                <project>hello_usb</project>
+                <configuration>RelWithDebInfo</configuration>
+            </member>
+            <member>
                 <project>bmp280_i2c</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
                 <project>i2c_bus_scan</project>
+                <configuration>RelWithDebInfo</configuration>
+            </member>
+            <member>
+                <project>ht16k33_i2c</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
@@ -1416,10 +1420,6 @@
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
-                <project>ssd1306_i2c</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
                 <project>pa1010d_i2c</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
@@ -1428,11 +1428,11 @@
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
-                <project>ht16k33_i2c</project>
+                <project>slave_mem_i2c</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
-                <project>slave_mem_i2c</project>
+                <project>ssd1306_i2c</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
@@ -1540,11 +1540,11 @@
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
-                <project>pio_ws2812_parallel</project>
+                <project>pio_ws2812</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
-                <project>pio_ws2812</project>
+                <project>pio_ws2812_parallel</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
@@ -1576,6 +1576,14 @@
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
+                <project>max7219_32x8_spi</project>
+                <configuration>RelWithDebInfo</configuration>
+            </member>
+            <member>
+                <project>max7219_8x7seg_spi</project>
+                <configuration>RelWithDebInfo</configuration>
+            </member>
+            <member>
                 <project>mpu9250_spi</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
@@ -1584,23 +1592,15 @@
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
+                <project>spi_flash</project>
+                <configuration>RelWithDebInfo</configuration>
+            </member>
+            <member>
                 <project>spi_master</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
                 <project>spi_slave</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
-                <project>spi_flash</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
-                <project>max7219_32x8_spi</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
-                <project>max7219_8x7seg_spi</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
@@ -1637,6 +1637,14 @@
             </member>
             <member>
                 <project>uart_advanced</project>
+                <configuration>RelWithDebInfo</configuration>
+            </member>
+            <member>
+                <project>dev_hid_composite</project>
+                <configuration>RelWithDebInfo</configuration>
+            </member>
+            <member>
+                <project>dev_lowlevel</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
@@ -1705,14 +1713,6 @@
             </member>
             <member>
                 <project>tinyusb_dev_webusb_serial</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
-                <project>dev_hid_composite</project>
-                <configuration>RelWithDebInfo</configuration>
-            </member>
-            <member>
-                <project>dev_lowlevel</project>
                 <configuration>RelWithDebInfo</configuration>
             </member>
             <member>
@@ -1723,23 +1723,11 @@
         <batchDefinition>
             <name>All - Release</name>
             <member>
-                <project>nec_transmit_library</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
                 <project>nec_receive_library</project>
                 <configuration>Release</configuration>
             </member>
             <member>
-                <project>blink</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>hello_serial</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>hello_usb</project>
+                <project>nec_transmit_library</project>
                 <configuration>Release</configuration>
             </member>
             <member>
@@ -1759,11 +1747,15 @@
                 <configuration>Release</configuration>
             </member>
             <member>
+                <project>microphone_adc</project>
+                <configuration>Release</configuration>
+            </member>
+            <member>
                 <project>onboard_temperature</project>
                 <configuration>Release</configuration>
             </member>
             <member>
-                <project>microphone_adc</project>
+                <project>blink</project>
                 <configuration>Release</configuration>
             </member>
             <member>
@@ -1843,11 +1835,23 @@
                 <configuration>Release</configuration>
             </member>
             <member>
+                <project>hello_serial</project>
+                <configuration>Release</configuration>
+            </member>
+            <member>
+                <project>hello_usb</project>
+                <configuration>Release</configuration>
+            </member>
+            <member>
                 <project>bmp280_i2c</project>
                 <configuration>Release</configuration>
             </member>
             <member>
                 <project>i2c_bus_scan</project>
+                <configuration>Release</configuration>
+            </member>
+            <member>
+                <project>ht16k33_i2c</project>
                 <configuration>Release</configuration>
             </member>
             <member>
@@ -1875,10 +1879,6 @@
                 <configuration>Release</configuration>
             </member>
             <member>
-                <project>ssd1306_i2c</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
                 <project>pa1010d_i2c</project>
                 <configuration>Release</configuration>
             </member>
@@ -1887,11 +1887,11 @@
                 <configuration>Release</configuration>
             </member>
             <member>
-                <project>ht16k33_i2c</project>
+                <project>slave_mem_i2c</project>
                 <configuration>Release</configuration>
             </member>
             <member>
-                <project>slave_mem_i2c</project>
+                <project>ssd1306_i2c</project>
                 <configuration>Release</configuration>
             </member>
             <member>
@@ -1999,11 +1999,11 @@
                 <configuration>Release</configuration>
             </member>
             <member>
-                <project>pio_ws2812_parallel</project>
+                <project>pio_ws2812</project>
                 <configuration>Release</configuration>
             </member>
             <member>
-                <project>pio_ws2812</project>
+                <project>pio_ws2812_parallel</project>
                 <configuration>Release</configuration>
             </member>
             <member>
@@ -2035,6 +2035,14 @@
                 <configuration>Release</configuration>
             </member>
             <member>
+                <project>max7219_32x8_spi</project>
+                <configuration>Release</configuration>
+            </member>
+            <member>
+                <project>max7219_8x7seg_spi</project>
+                <configuration>Release</configuration>
+            </member>
+            <member>
                 <project>mpu9250_spi</project>
                 <configuration>Release</configuration>
             </member>
@@ -2043,23 +2051,15 @@
                 <configuration>Release</configuration>
             </member>
             <member>
+                <project>spi_flash</project>
+                <configuration>Release</configuration>
+            </member>
+            <member>
                 <project>spi_master</project>
                 <configuration>Release</configuration>
             </member>
             <member>
                 <project>spi_slave</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>spi_flash</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>max7219_32x8_spi</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>max7219_8x7seg_spi</project>
                 <configuration>Release</configuration>
             </member>
             <member>
@@ -2096,6 +2096,14 @@
             </member>
             <member>
                 <project>uart_advanced</project>
+                <configuration>Release</configuration>
+            </member>
+            <member>
+                <project>dev_hid_composite</project>
+                <configuration>Release</configuration>
+            </member>
+            <member>
+                <project>dev_lowlevel</project>
                 <configuration>Release</configuration>
             </member>
             <member>
@@ -2164,14 +2172,6 @@
             </member>
             <member>
                 <project>tinyusb_dev_webusb_serial</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>dev_hid_composite</project>
-                <configuration>Release</configuration>
-            </member>
-            <member>
-                <project>dev_lowlevel</project>
                 <configuration>Release</configuration>
             </member>
             <member>
